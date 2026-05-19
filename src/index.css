@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --primary-900: #1E3A5F;
+  --primary-700: #1D4ED8;
+  --primary-500: #2563EB;
+  --primary-400: #3B82F6;
+  --primary-300: #60A5FA;
+  --primary-100: #DBEAFE;
+  --primary-50: #EFF6FF;
+
+  --success-600: #059669;
+  --success-100: #D1FAE5;
+  --warning-600: #D97706;
+  --warning-100: #FEF3C7;
+  --error-600: #DC2626;
+  --error-100: #FEE2E2;
+
+  --gray-900: #0F172A;
+  --gray-800: #1E293B;
+  --gray-700: #334155;
+  --gray-600: #475569;
+  --gray-500: #64748B;
+  --gray-400: #94A3B8;
+  --gray-300: #CBD5E1;
+  --gray-200: #E2E8F0;
+  --gray-100: #F1F5F9;
+  --gray-50: #F8FAFC;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", sans-serif;
+  font-size: 14px;
+  color: var(--gray-800);
+  background: var(--gray-50);
+  margin: 0;
+}
+
+.font-num {
+  font-family: "Roboto Mono", "SF Mono", monospace;
+  font-variant-numeric: tabular-nums;
+}
